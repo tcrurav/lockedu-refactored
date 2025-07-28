@@ -19,7 +19,7 @@ npm run start
 then
 
 ```bash
-cs ../frontend
+cd ../frontend
 npm run dev
 ```
 
