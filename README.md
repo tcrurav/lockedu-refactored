@@ -8,7 +8,7 @@
 ## Setup
 
 1. Clone this repo
-2. Configure `.env` (check `.env.example`) in both front and backend folders
+2. Configure `.env` (check `.env.example`) in both front and backend folders.
 3. Run:
 
 ```bash
