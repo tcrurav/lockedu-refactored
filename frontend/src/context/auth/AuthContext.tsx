@@ -36,7 +36,7 @@ function useAuthInternal(): AuthContextType {
           navigate('/perfil');
           return response;
         } else {
-          throw new Error('Credenciales incorrectas.');
+          throw new Error('Credenciales inválidas.');
         }
       } catch (error) {
         console.error('Login error:', error);

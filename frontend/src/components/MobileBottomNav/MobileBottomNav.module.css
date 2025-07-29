@@ -1,0 +1,49 @@
+﻿﻿.navbar {
+  width: 100vw;
+  height: 10vh;
+  background-color: var(--mantine-color-myColor-4);
+}
+
+.navbarMain {
+  flex: 1;
+}
+
+.link {
+  width: rem(100px);
+  height: rem(70px);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: var(--mantine-color-black);
+
+  &:hover {
+    box-shadow: var(--mantine-shadow-lg);
+    background-color: var(--mantine-color-myCOlor-8);
+    color: var(--mantine-color-black);
+  }
+
+  &[data-active] {
+    &,
+    &:hover {
+      box-shadow: var(--mantine-shadow-sm);
+      background-color: var(--mantine-color-myColor-5);
+      color: var(--mantine-color-myColor-0);
+    }
+  }
+}
+
+Image {
+  cursor: pointer;
+}
+
+.link {
+  transition: color 0.2s ease-in-out;
+}
+
+.link svg {
+  color: white; /* Default color */
+}
+
+.link:hover svg {
+  color: var(--mantine-color-myColor-0); /* Change color on hover */
+}

@@ -101,7 +101,7 @@ db.sequelize
 
     runSeeders();
 
-    server.listen(process.env.HOST_PORT_DEV || 8082, '0.0.0.0', () => {
+    server.listen(process.env.HOST_PORT_DEV || 8082, () => {
       console.log(`Server running on port ${process.env.HOST_PORT_DEV || 8082}`);
     });
 
