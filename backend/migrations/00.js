@@ -320,6 +320,7 @@ var migrationCommands = function (transaction) {
             allowNull: false,
           },
           description: DataTypes.STRING,
+          isReserved: DataTypes.BOOLEAN,
           state: DataTypes.ENUM("booked", "available"),
         },
         {
